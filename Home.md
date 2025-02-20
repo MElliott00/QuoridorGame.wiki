@@ -4,11 +4,11 @@ Quoridor Overview
 Quoridor is a strategy board game played on a 9x9 grid where two players try to move their pawns from their starting side of the board to the opposite side. However, each player is allowed to place up to 10 barriers on the board to block the opponent's movement.
 
 **Game Rules**
-1.Board: A 9x9 grid with 81 squares, and each player starts on one of the middle rows (e.g., player 1 starts at the bottom, player 2 starts at the top).
-2.Movement: A pawn moves one square at a time, either horizontally or vertically.
-3.Barriers: Players can place barriers to block their opponent's path. Each barrier covers 2 squares and can be placed either horizontally or vertically between two squares.
-4.Objective: The goal is to be the first player to reach the opposite side of the board.
-5.Turns: On a player's turn, they can either move their pawn or place a barrier.
+1. Board: A 9x9 grid with 81 squares, and each player starts on one of the middle rows (e.g., player 1 starts at the bottom, player 2 starts at the top).
+2. Movement: A pawn moves one square at a time, either horizontally or vertically.
+3. Barriers: Players can place barriers to block their opponent's path. Each barrier covers 2 squares and can be placed either horizontally or vertically between two squares.
+4. Objective: The goal is to be the first player to reach the opposite side of the board.
+5. Turns: On a player's turn, they can either move their pawn or place a barrier.
 
 **Player's Actions on Each Turn**
  1. Move: The player moves their pawn by one square in any of the four cardinal directions.
